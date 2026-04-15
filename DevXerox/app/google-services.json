@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "359475569111",
+    "firebase_url": "https://practical7-a8d48-default-rtdb.firebaseio.com",
+    "project_id": "practical7-a8d48",
+    "storage_bucket": "practical7-a8d48.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359475569111:android:cf4a5a410404ebc6656b92",
+        "android_client_info": {
+          "package_name": "com.devxerox.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjRo6AgHY3uT_zopl6Gr8F-uWHSi_p70I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
